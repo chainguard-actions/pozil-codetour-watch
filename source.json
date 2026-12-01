@@ -4,13 +4,13 @@
   "version": "v2.0.0",
   "commit_sha": "438c409d8cedc298aa00d615c65d441043776283",
   "url": "https://github.com/pozil/codetour-watch",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
   "node_artifact": {
-    "gcs_uri": "gs://prod-actions-node-artifacts/node-artifacts/pozil/codetour-watch/v2.0.0/sha256-75d6f9f1870bfff827bf9a48571d408fc803aa90047eeecc84a511e3aa840c2d.tar.gz",
-    "sha256": "75d6f9f1870bfff827bf9a48571d408fc803aa90047eeecc84a511e3aa840c2d",
-    "size_bytes": 698802
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/pozil/codetour-watch/v2.0.0/sha256-95f0cd1ff1ec7d6eec58988a98c744ea45b18a12c4aa3dd7ebd933eaf5b63a01.tar.gz",
+    "sha256": "95f0cd1ff1ec7d6eec58988a98c744ea45b18a12c4aa3dd7ebd933eaf5b63a01",
+    "size_bytes": 725625
   }
 }
